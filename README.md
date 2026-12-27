@@ -40,7 +40,7 @@ for more information.
 - [Avian](https://github.com/Jondolf/avian) physics
 - Generic set of starting plugins with your games logic inside `GamePlugin`
 - `TLDR.md` for quick reference and passing to LLMs
-- `.agents` folder with bevy skills for LLMs
+- Looking for coding agent skills for bevy? Check out [`bevy-skills`][https://github.com/nolantait/bevy-skills]
 
 ## Missing
 
